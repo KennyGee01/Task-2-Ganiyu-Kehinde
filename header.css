@@ -1,0 +1,98 @@
+.headers-container{
+   position: fixed;
+   left: 0px;
+   right: 0px;
+   z-index: 1000;
+   padding-top: 7px;
+   top: 0px;
+   background-color:rgb(200, 194, 194)
+}
+
+
+.topheader{
+   display: flex;
+   justify-content: space-between;
+   height: 50px;
+}
+
+.leftsection {
+   display: flex;
+   margin-left: 10px;
+}
+
+.leftsection img{
+   width: 40px;
+   height: 40px;
+}
+
+.rightsection{
+   display: flex;
+    margin-right: 10px;
+}
+
+.exclbutton{
+   margin-right: 10px;
+   margin-top: 13px;
+   background-color: grey;
+   width: 20px;
+   border: none;
+   height: 10px;
+   font-size: 12px;
+   font-weight: 700;
+   border-radius: 10px;
+   padding-bottom: 20px;
+}
+.profilepix{
+   width: 40px;
+   height: 40px;
+   border-radius: 20px;
+}
+
+.custom-select:hover,
+.exclbutton:hover,
+.leftsection:hover,
+.profilepix:hover{
+   cursor: pointer;
+}
+.custom-select{
+margin-left: 10px;
+margin-top: 12px;
+margin-bottom: 18px;
+}
+ 
+.secondheader{
+   display: flex;
+   justify-content: space-evenly;
+   height: 50px;
+   border-bottom: 1px solid rgb(166, 106, 106);
+   border-top: 1px solid rgb(241, 233, 233);
+}
+.secondheader > button {
+   display: flex;
+   align-items: center;
+   font-size: 16px;
+   border: none;
+   padding: 12px 16px;
+   margin: 0px 24px 0px 0px;
+   background-color: rgb(236, 228, 228);
+}
+
+.secondheader:hover .Home,
+.secondheader:hover .people,
+.secondheader:hover .time-off,
+.secondheader:hover .training,
+.secondheader:hover .benefits,
+.secondheader:hover .documents,
+.secondheader:hover .tasks,
+.secondheader:hover .attendance,
+.secondheader:hover .payslips,
+.secondheader:hover .greaterthan{
+   cursor: pointer;
+}
+
+.secondheader .Home{
+   background-color: #ebeffa;
+   border-top-left-radius: 8px;
+   border-top-right-radius: 8px;
+   border-bottom: 4px solid blue;
+}
